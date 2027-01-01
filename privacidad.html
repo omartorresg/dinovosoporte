@@ -180,7 +180,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
     </div>
     <h1>Política de Privacidad</h1>
-    <div class="hero-date">Última actualización: 29 de diciembre de 2026</div>
+    <div class="hero-date">Última actualización: 1 de enero de 2027</div>
   </div>
 
   <!-- CONTENIDO -->
@@ -202,6 +202,7 @@
         <li><span><b>Datos financieros que tú ingresas:</b> transacciones, categorías, metas de ahorro, aportes, inversiones y configuraciones. Dinovo no custodia tu dinero ni ejecuta transacciones reales.</span></li>
         <li><span><b>Audio (registro por voz):</b> el sistema de reconocimiento de voz de tu teléfono (Google o Apple) convierte tu voz en texto. Dinovo no recibe ni guarda el audio; solo el texto transcrito se envía a la IA para identificar los movimientos.</span></li>
         <li><span><b>Imágenes (escaneo OCR de facturas):</b> el texto de la factura se lee en tu dispositivo con Google ML Kit. La imagen no se sube ni se conserva; solo el texto leído se envía a la IA para extraer el monto y la categoría.</span></li>
+        <li><span><b>Estados de cuenta (plan Pro, opcional):</b> si subes el estado de cuenta de tu banco (PDF, Excel o CSV), se envía a la IA para extraer tus movimientos. El archivo no se guarda: solo guardamos los movimientos para que los revises y un resumen (totales, intereses, comisiones, suscripciones y posibles cobros duplicados). No necesitamos ni conocemos tus claves bancarias.</span></li>
         <li><span><b>Correos de tus bancos (plan Pro, opcional):</b> si conectas tu Gmail u Outlook, Dinovo lee solo los correos enviados por bancos y entidades financieras reconocidas para detectar tus movimientos. Guardamos el texto de cada correo bancario analizado junto al movimiento detectado, para que puedas revisarlo y para no analizarlo dos veces. No leemos ni guardamos ningún otro correo, y puedes desconectar tu correo cuando quieras.</span></li>
         <li><span><b>Conversaciones con el chatbot Dino:</b> son temporales. Se borran automáticamente cuando sales del chat y no se almacenan en tu historial.</span></li>
         <li><span><b>Datos de dispositivo y uso:</b> sistema operativo y su versión, versión de la app y rachas de uso. Si la app falla, se envía un reporte técnico del error (en qué parte de la app ocurrió, el sistema operativo y la versión) para poder corregirlo; no incluye tus montos, movimientos ni mensajes.</span></li>
@@ -215,7 +216,7 @@
 
     <div class="seccion">
       <div class="seccion-head"><div class="seccion-num">4</div><div class="seccion-titulo">Procesamiento por IA</div></div>
-      <p>Las funciones de IA de los planes Premium y Pro usan Claude, de Anthropic. El chatbot Dino envía un resumen de tus finanzas para darte respuestas personalizadas; el registro por voz y el escaneo de facturas envían el texto transcrito o leído; y la sincronización bancaria (Pro) envía el texto de los correos de tus bancos para detectar los movimientos. Anthropic procesa estos datos solo para responder y no los usa para entrenar sus modelos.</p>
+      <p>Las funciones de IA de los planes Premium y Pro usan Claude, de Anthropic. El chatbot Dino envía un resumen de tus finanzas para darte respuestas personalizadas; el registro por voz y el escaneo de facturas envían el texto transcrito o leído; y en Pro, la lectura de estados de cuenta envía el archivo que subes, y la sincronización con el correo (si la activas) envía el texto de los correos de tus bancos, para detectar los movimientos. Anthropic procesa estos datos solo para responder y no los usa para entrenar sus modelos.</p>
       <p>El uso y la transferencia a otras aplicaciones de la información recibida de las API de Google se ajustan a la Política de Datos de Usuario de los Servicios de API de Google, incluidos los requisitos de Uso Limitado. Los datos de tu Gmail o Outlook se usan únicamente para detectar tus movimientos bancarios: no se venden, no se usan para publicidad y no se usan para entrenar modelos de IA.</p>
       <p>Las funciones de IA Básica (Dino Básico) funcionan 100% en tu dispositivo sin enviar nada externo. Para garantizar el servicio, el chatbot tiene un límite de 100 mensajes por día en Premium y 500 en Pro.</p>
     </div>
@@ -236,7 +237,7 @@
       <p>No vendemos tu información personal. Compartimos datos únicamente con los siguientes proveedores bajo obligaciones de confidencialidad:</p>
       <ul class="bullets">
         <li><span><b>Supabase:</b> infraestructura de base de datos y autenticación (hospedaje en AWS).</span></li>
-        <li><span><b>Anthropic:</b> procesamiento de IA del chatbot, el registro por voz, el escaneo de facturas y la detección de movimientos bancarios (sin tu nombre ni tu correo).</span></li>
+        <li><span><b>Anthropic:</b> procesamiento de IA del chatbot, el registro por voz, el escaneo de facturas, la lectura de estados de cuenta y la detección de movimientos bancarios (sin tu nombre ni tu correo).</span></li>
         <li><span><b>Google:</b> inicio de sesión con Google (opcional), lectura de los correos de tus bancos en Gmail si la activas, y ML Kit para leer facturas en tu dispositivo.</span></li>
         <li><span><b>Apple:</b> inicio de sesión con Apple (opcional).</span></li>
         <li><span><b>Microsoft:</b> lectura de los correos de tus bancos en Outlook o Hotmail, solo si la activas.</span></li>
